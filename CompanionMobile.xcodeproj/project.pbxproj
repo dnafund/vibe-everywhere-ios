@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000031 /* CompanionMobileApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000021 /* CompanionMobileApp.swift */; };
+		AA0000000000000000000032 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000041 /* AppState.swift */; };
+		AA0000000000000000000033 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000042 /* AppColors.swift */; };
+		AA0000000000000000000034 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000043 /* AppTypography.swift */; };
+		AA0000000000000000000036 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000044 /* CardView.swift */; };
+		AA0000000000000000000037 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000045 /* EmptyStateView.swift */; };
+		AA0000000000000000000038 /* GradientButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000046 /* GradientButton.swift */; };
+		AA0000000000000000000039 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000047 /* LoadingView.swift */; };
+		AA000000000000000000003A /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000048 /* StatusBadge.swift */; };
+		AA000000000000000000003B /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000049 /* APIError.swift */; };
+		AA000000000000000000003C /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004A /* Agent.swift */; };
+		AA000000000000000000003D /* AgentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004B /* AgentStore.swift */; };
+		AA000000000000000000003E /* AgentTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004C /* AgentTask.swift */; };
+		AA000000000000000000003F /* ChatStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004D /* ChatStore.swift */; };
+		AA0000000000000000000040 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004E /* Message.swift */; };
+		AA0000000000000000000050 /* ServerHealth.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004F /* ServerHealth.swift */; };
+		AA0000000000000000000051 /* TaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000060 /* TaskStore.swift */; };
+		AA0000000000000000000052 /* WebSocketEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000061 /* WebSocketEvent.swift */; };
+		AA0000000000000000000053 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000062 /* APIClient.swift */; };
+		AA0000000000000000000054 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000063 /* NotificationService.swift */; };
+		AA0000000000000000000055 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000023 /* SettingsStore.swift */; };
+		AA0000000000000000000056 /* WebSocketManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000064 /* WebSocketManager.swift */; };
+		AA0000000000000000000057 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000065 /* MainTabView.swift */; };
+		AA0000000000000000000058 /* AgentCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000066 /* AgentCard.swift */; };
+		AA0000000000000000000059 /* AgentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000067 /* AgentDetailView.swift */; };
+		AA000000000000000000005A /* AgentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000068 /* AgentsView.swift */; };
+		AA000000000000000000005B /* ChatInputBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000069 /* ChatInputBar.swift */; };
+		AA000000000000000000005C /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006A /* ChatView.swift */; };
+		AA000000000000000000005D /* MessageBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006B /* MessageBubble.swift */; };
+		AA000000000000000000005E /* StreamingDotsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006C /* StreamingDotsView.swift */; };
+		AA000000000000000000005F /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006D /* DashboardView.swift */; };
+		AA0000000000000000000070 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006E /* SettingsView.swift */; };
+		AA0000000000000000000071 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006F /* TaskDetailView.swift */; };
+		AA0000000000000000000072 /* TaskRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000073 /* TaskRow.swift */; };
+		AA0000000000000000000074 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000075 /* TasksView.swift */; };
+		AA0000000000000000000076 /* CompanionWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000024 /* CompanionWebView.swift */; };
+		AA0000000000000000000077 /* WebViewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000078 /* WebViewScreen.swift */; };
+		AA0000000000000000000035 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000025 /* Assets.xcassets */; };
+		BB0000000000000000000001 /* ChatConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000011 /* ChatConfig.swift */; };
+		BB0000000000000000000002 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000012 /* Session.swift */; };
+		BB0000000000000000000003 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* SessionStore.swift */; };
+		BB0000000000000000000004 /* ChatToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000014 /* ChatToolbar.swift */; };
+		BB0000000000000000000005 /* ChatMetaBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000015 /* ChatMetaBar.swift */; };
+		BB0000000000000000000006 /* SessionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000016 /* SessionListView.swift */; };
+		BB0000000000000000000007 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000017 /* Project.swift */; };
+		BB0000000000000000000008 /* ProjectPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000018 /* ProjectPickerView.swift */; };
+		BB0000000000000000000009 /* NewSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000019 /* NewSessionView.swift */; };
+		CC000000000000000000000A /* OptionButtonsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC000000000000000000001A /* OptionButtonsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000005 /* CompanionMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CompanionMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000021 /* CompanionMobileApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionMobileApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000041 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA0000000000000000000042 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		AA0000000000000000000043 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		AA0000000000000000000044 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000045 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000046 /* GradientButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientButton.swift; sourceTree = "<group>"; };
+		AA0000000000000000000047 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000048 /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		AA0000000000000000000049 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		AA000000000000000000004A /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		AA000000000000000000004B /* AgentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentStore.swift; sourceTree = "<group>"; };
+		AA000000000000000000004C /* AgentTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentTask.swift; sourceTree = "<group>"; };
+		AA000000000000000000004D /* ChatStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatStore.swift; sourceTree = "<group>"; };
+		AA000000000000000000004E /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		AA000000000000000000004F /* ServerHealth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerHealth.swift; sourceTree = "<group>"; };
+		AA0000000000000000000060 /* TaskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskStore.swift; sourceTree = "<group>"; };
+		AA0000000000000000000061 /* WebSocketEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketEvent.swift; sourceTree = "<group>"; };
+		AA0000000000000000000062 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		AA0000000000000000000063 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA0000000000000000000023 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		AA0000000000000000000064 /* WebSocketManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketManager.swift; sourceTree = "<group>"; };
+		AA0000000000000000000065 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000066 /* AgentCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentCard.swift; sourceTree = "<group>"; };
+		AA0000000000000000000067 /* AgentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDetailView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000068 /* AgentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentsView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000069 /* ChatInputBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatInputBar.swift; sourceTree = "<group>"; };
+		AA000000000000000000006A /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		AA000000000000000000006B /* MessageBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubble.swift; sourceTree = "<group>"; };
+		AA000000000000000000006C /* StreamingDotsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingDotsView.swift; sourceTree = "<group>"; };
+		AA000000000000000000006D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		AA000000000000000000006E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA000000000000000000006F /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000073 /* TaskRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRow.swift; sourceTree = "<group>"; };
+		AA0000000000000000000075 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000024 /* CompanionWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionWebView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000078 /* WebViewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewScreen.swift; sourceTree = "<group>"; };
+		AA0000000000000000000025 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000026 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000011 /* ChatConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatConfig.swift; sourceTree = "<group>"; };
+		BB0000000000000000000012 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		BB0000000000000000000013 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		BB0000000000000000000014 /* ChatToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatToolbar.swift; sourceTree = "<group>"; };
+		BB0000000000000000000015 /* ChatMetaBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMetaBar.swift; sourceTree = "<group>"; };
+		BB0000000000000000000016 /* SessionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionListView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000017 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		BB0000000000000000000018 /* ProjectPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectPickerView.swift; sourceTree = "<group>"; };
+		BB0000000000000000000019 /* NewSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewSessionView.swift; sourceTree = "<group>"; };
+		CC000000000000000000001A /* OptionButtonsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionButtonsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000020 /* CompanionMobile */,
+				AA0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000005 /* CompanionMobile.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000020 /* CompanionMobile */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000A0 /* App */,
+				AA00000000000000000000A1 /* Theme */,
+				AA00000000000000000000A3 /* Models */,
+				AA00000000000000000000A4 /* Services */,
+				AA00000000000000000000A5 /* Views */,
+				AA0000000000000000000025 /* Assets.xcassets */,
+				AA0000000000000000000026 /* Info.plist */,
+			);
+			path = CompanionMobile;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000021 /* CompanionMobileApp.swift */,
+				AA0000000000000000000041 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A1 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000042 /* AppColors.swift */,
+				AA0000000000000000000043 /* AppTypography.swift */,
+				AA00000000000000000000A2 /* Components */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000044 /* CardView.swift */,
+				AA0000000000000000000045 /* EmptyStateView.swift */,
+				AA0000000000000000000046 /* GradientButton.swift */,
+				AA0000000000000000000047 /* LoadingView.swift */,
+				AA0000000000000000000048 /* StatusBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000049 /* APIError.swift */,
+				AA000000000000000000004A /* Agent.swift */,
+				AA000000000000000000004B /* AgentStore.swift */,
+				AA000000000000000000004C /* AgentTask.swift */,
+				BB0000000000000000000011 /* ChatConfig.swift */,
+				AA000000000000000000004D /* ChatStore.swift */,
+				AA000000000000000000004E /* Message.swift */,
+				BB0000000000000000000017 /* Project.swift */,
+				AA000000000000000000004F /* ServerHealth.swift */,
+				BB0000000000000000000012 /* Session.swift */,
+				BB0000000000000000000013 /* SessionStore.swift */,
+				AA0000000000000000000060 /* TaskStore.swift */,
+				AA0000000000000000000061 /* WebSocketEvent.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A4 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000062 /* APIClient.swift */,
+				AA0000000000000000000063 /* NotificationService.swift */,
+				AA0000000000000000000023 /* SettingsStore.swift */,
+				AA0000000000000000000064 /* WebSocketManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000065 /* MainTabView.swift */,
+				AA00000000000000000000A6 /* Agents */,
+				AA00000000000000000000A7 /* Chat */,
+				AA00000000000000000000A8 /* Dashboard */,
+				BB00000000000000000000AD /* Projects */,
+				BB00000000000000000000AC /* Sessions */,
+				AA00000000000000000000A9 /* Settings */,
+				AA00000000000000000000AA /* Tasks */,
+				AA00000000000000000000AB /* WebView */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BB00000000000000000000AC /* Sessions */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000019 /* NewSessionView.swift */,
+				BB0000000000000000000016 /* SessionListView.swift */,
+			);
+			path = Sessions;
+			sourceTree = "<group>";
+		};
+		BB00000000000000000000AD /* Projects */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000018 /* ProjectPickerView.swift */,
+			);
+			path = Projects;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A6 /* Agents */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000066 /* AgentCard.swift */,
+				AA0000000000000000000067 /* AgentDetailView.swift */,
+				AA0000000000000000000068 /* AgentsView.swift */,
+			);
+			path = Agents;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A7 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000069 /* ChatInputBar.swift */,
+				BB0000000000000000000015 /* ChatMetaBar.swift */,
+				BB0000000000000000000014 /* ChatToolbar.swift */,
+				AA000000000000000000006A /* ChatView.swift */,
+				AA000000000000000000006B /* MessageBubble.swift */,
+				CC000000000000000000001A /* OptionButtonsView.swift */,
+				AA000000000000000000006C /* StreamingDotsView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A8 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000006D /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000A9 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000006E /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000AA /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000006F /* TaskDetailView.swift */,
+				AA0000000000000000000073 /* TaskRow.swift */,
+				AA0000000000000000000075 /* TasksView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000AB /* WebView */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000024 /* CompanionWebView.swift */,
+				AA0000000000000000000078 /* WebViewScreen.swift */,
+			);
+			path = WebView;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000004 /* CompanionMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000009 /* Build configuration list for PBXNativeTarget "CompanionMobile" */;
+			buildPhases = (
+				AA0000000000000000000006 /* Sources */,
+				AA0000000000000000000007 /* Frameworks */,
+				AA0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CompanionMobile;
+			productName = CompanionMobile;
+			productReference = AA0000000000000000000005 /* CompanionMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA0000000000000000000004 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AA0000000000000000000012 /* Build configuration list for PBXProject "CompanionMobile" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000002;
+			productRefGroup = AA0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000004 /* CompanionMobile */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000035 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000031 /* CompanionMobileApp.swift in Sources */,
+				AA0000000000000000000032 /* AppState.swift in Sources */,
+				AA0000000000000000000033 /* AppColors.swift in Sources */,
+				AA0000000000000000000034 /* AppTypography.swift in Sources */,
+				AA0000000000000000000036 /* CardView.swift in Sources */,
+				AA0000000000000000000037 /* EmptyStateView.swift in Sources */,
+				AA0000000000000000000038 /* GradientButton.swift in Sources */,
+				AA0000000000000000000039 /* LoadingView.swift in Sources */,
+				AA000000000000000000003A /* StatusBadge.swift in Sources */,
+				AA000000000000000000003B /* APIError.swift in Sources */,
+				AA000000000000000000003C /* Agent.swift in Sources */,
+				AA000000000000000000003D /* AgentStore.swift in Sources */,
+				AA000000000000000000003E /* AgentTask.swift in Sources */,
+				AA000000000000000000003F /* ChatStore.swift in Sources */,
+				AA0000000000000000000040 /* Message.swift in Sources */,
+				AA0000000000000000000050 /* ServerHealth.swift in Sources */,
+				AA0000000000000000000051 /* TaskStore.swift in Sources */,
+				AA0000000000000000000052 /* WebSocketEvent.swift in Sources */,
+				AA0000000000000000000053 /* APIClient.swift in Sources */,
+				AA0000000000000000000054 /* NotificationService.swift in Sources */,
+				AA0000000000000000000055 /* SettingsStore.swift in Sources */,
+				AA0000000000000000000056 /* WebSocketManager.swift in Sources */,
+				AA0000000000000000000057 /* MainTabView.swift in Sources */,
+				AA0000000000000000000058 /* AgentCard.swift in Sources */,
+				AA0000000000000000000059 /* AgentDetailView.swift in Sources */,
+				AA000000000000000000005A /* AgentsView.swift in Sources */,
+				AA000000000000000000005B /* ChatInputBar.swift in Sources */,
+				AA000000000000000000005C /* ChatView.swift in Sources */,
+				AA000000000000000000005D /* MessageBubble.swift in Sources */,
+				AA000000000000000000005E /* StreamingDotsView.swift in Sources */,
+				AA000000000000000000005F /* DashboardView.swift in Sources */,
+				AA0000000000000000000070 /* SettingsView.swift in Sources */,
+				AA0000000000000000000071 /* TaskDetailView.swift in Sources */,
+				AA0000000000000000000072 /* TaskRow.swift in Sources */,
+				AA0000000000000000000074 /* TasksView.swift in Sources */,
+				AA0000000000000000000076 /* CompanionWebView.swift in Sources */,
+				AA0000000000000000000077 /* WebViewScreen.swift in Sources */,
+				BB0000000000000000000001 /* ChatConfig.swift in Sources */,
+				BB0000000000000000000002 /* Session.swift in Sources */,
+				BB0000000000000000000003 /* SessionStore.swift in Sources */,
+				BB0000000000000000000004 /* ChatToolbar.swift in Sources */,
+				BB0000000000000000000005 /* ChatMetaBar.swift in Sources */,
+				BB0000000000000000000006 /* SessionListView.swift in Sources */,
+				BB0000000000000000000007 /* Project.swift in Sources */,
+				BB0000000000000000000008 /* ProjectPickerView.swift in Sources */,
+				BB0000000000000000000009 /* NewSessionView.swift in Sources */,
+				CC000000000000000000000A /* OptionButtonsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J523GX7XGP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CompanionMobile/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vibe Everywhere";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.datthieu.VibeEverywhere;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J523GX7XGP;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CompanionMobile/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vibe Everywhere";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.datthieu.VibeEverywhere;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA0000000000000000000009 /* Build configuration list for PBXNativeTarget "CompanionMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000010 /* Debug */,
+				AA0000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000012 /* Build configuration list for PBXProject "CompanionMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000013 /* Debug */,
+				AA0000000000000000000014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}
