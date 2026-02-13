@@ -14,11 +14,44 @@ iOS companion app for managing Claude AI sessions remotely. Chat with Claude, ma
 
 ## Requirements
 
-- macOS with Xcode 15+ installed
-- iOS 17.0+ device or simulator
+- iOS 17.0+ iPhone
 - A running Vibe Everywhere companion server
 
-## Setup & Build
+## Quick Install (No Mac Required)
+
+If you don't have a Mac with Xcode, you can install the pre-built IPA directly.
+
+### Download
+
+Download **[VibeEverywhere.ipa](./VibeEverywhere.ipa)** from this repo.
+
+### Install on Windows PC
+
+1. Download and install **[Sideloadly](https://sideloadly.io)** on your PC
+2. Connect your iPhone to PC via USB cable
+3. Open Sideloadly, drag the `VibeEverywhere.ipa` file into it
+4. Enter your Apple ID (a free account works)
+5. Click **Start** — the app will be installed on your iPhone
+6. On iPhone: go to **Settings > General > VPN & Device Management**
+7. Tap your Apple ID profile and tap **Trust**
+
+### Install on Mac (without Xcode)
+
+1. Download and install **[Sideloadly](https://sideloadly.io)** for macOS
+2. Same steps as Windows above
+
+### Important Notes
+
+- The IPA must be re-signed with your own Apple ID via Sideloadly
+- Free Apple IDs: app expires after **7 days** (just re-install to renew)
+- Paid Apple Developer account ($99/year): app lasts **1 year**
+- iTunes/Apple Devices app must be installed on Windows for Sideloadly to detect your iPhone
+
+---
+
+## Build From Source (Mac Only)
+
+Requires macOS with Xcode 15+ installed.
 
 ### 1. Clone the repo
 
